@@ -1,1 +1,1 @@
-Welcome to the IntermedioJava wiki!
+Acá podrás encontrar páginas de información útil de POO en Java
