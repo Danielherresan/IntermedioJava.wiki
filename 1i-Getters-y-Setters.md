@@ -1,7 +1,7 @@
 Los Getters y Setters nos permiten leer y escribir (respectivamente) los valores de nuestras variables privadas desde fuera de la clase donde fueron creadas. Con los Getters obtenemos los datos de las variables y con los Setters asignamos o cambiamos su valor.
 
 También puedes usar los atajos de tu IDE favorito para generar los métodos getters y setters de todas o algunas de tus variables.
-
+```java
 public class Patient {
   private String name;
 
@@ -13,3 +13,4 @@ public class Patient {
     this.name = newName;
   }
 }
+```
