@@ -56,10 +56,12 @@ Donde K es el key o clave
 Donde V es el value o valor
 
 Podemos declarar un map de la siguiente forma:
+```java
 
 Map<Integer, String> map = new HashMap<Integer, String>();
 Map<Integer, String> treeMap = new TreeMap<Integer, String>();
 Map<Integer, String> linkedHashMap = new LinkedHashMap<Integer, String>();
+```
 Como observas solo se puede construir el objeto con tres elementos que implementan de ella: HashMap, TreeMap y LinkedHashMap dejando fuera HashTable y SortedMap. SortedMap estará fuera pues es una interfaz y HashTable ha quedado deprecada pues tiene métodos redundantes en otras clases. Mira la funcionalidad de cada uno.
 
 Como te conté hace un momento Map tiene implementaciones:
