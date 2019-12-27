@@ -99,3 +99,7 @@ while(it.hasNext()){
   System.out.println("Clave: " + key + " -> Valor: " + treeMap.get(key));
 }
 ```
+
+Esta imagen resulta ser de utilidad
+
+![diag](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/diagrama_composicion.jpg?raw=true)
