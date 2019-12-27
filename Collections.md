@@ -6,7 +6,8 @@ Los collections se diferencian de los arrays en que su tamaño no es fijo y por 
 
 A continuación te muestro un diagrama de su composición:
 
-[https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/diagrama_composicion.jpg?raw=true](compose)
+![img](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/diagrama_composicion.jpg?raw=true)
+
 Como podemos observar el elemento más alto es la interfaz Collection, para lo cual, partiendo de su naturalidad de interface, entendemos que tiene una serie de métodos “básicos” dónde su comportamiento será definido a medida que se vaya implementando en más elementos. De ella se desprenden principalmente las interfaces Set y List.
 
 La interface Set tendrá las siguientes características:
@@ -35,6 +36,7 @@ Clase Vector es sincronizada, los datos están más seguros pero es más lento.
 Clase LinkedList, puede contener elementos duplicados, no está sincronizada (es más rápida) al ser una estructura de datos doblemente ligada podemos añadir datos por encima de la pila o por debajo.
 
 ![list](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/List.jpg?raw=true)
+
 Sigamos con Map
 Lo primero que debes saber es que tiene tres implementaciones:
 
@@ -43,7 +45,9 @@ LinkedHashMap
 HashMap
 SortedMap ➡️ TreeMap
 
-https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/interface.jpg?raw=true
+[img3](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/interface.jpg?raw=true)
+
+<img src ="https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/interface.jpg?raw=true">
 
 La interfaz Map no hereda de la interfaz Collection porque representa una estructura de datos de Mapeo y no de colección simple de objetos. Esta estructura es más compleja, pues cada elemento deberá venir en pareja con otro dato que funcionará como la llave del elemento.
 
