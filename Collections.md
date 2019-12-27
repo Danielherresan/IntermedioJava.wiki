@@ -45,8 +45,7 @@ LinkedHashMap
 HashMap
 SortedMap ➡️ TreeMap
 
-[img3](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/interface.jpg?raw=true)
-
+![srcimg3](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/interface.jpg?raw=true)
 
 
 La interfaz Map no hereda de la interfaz Collection porque representa una estructura de datos de Mapeo y no de colección simple de objetos. Esta estructura es más compleja, pues cada elemento deberá venir en pareja con otro dato que funcionará como la llave del elemento.
