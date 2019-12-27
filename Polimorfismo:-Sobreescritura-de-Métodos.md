@@ -14,7 +14,8 @@ Por ejemplo sobreescribiento el método toSting es así
         return "el nombre del usuario es : "+super.getName()
                 + "\nsu email : " + super.getAddress()
                 +"\nEs un paciente y su estatura es : " + this.getHeight()
-                +"\nSu peso : " + this.getWeight() + "\nsu cumpleaños : "+this.getBirthday()
+                +"\nSu peso : " + this.getWeight() 
+                +"\nsu cumpleaños : "+this.getBirthday()
                 + "\n su sangre es del tipo : " + this.getBlood();
     }
 ```
