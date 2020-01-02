@@ -102,4 +102,4 @@ while(it.hasNext()){
 
 Esta imagen resulta ser de utilidad
 
-![diag](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/diagrama_composicion.jpg?raw=true)
+![diag](https://github.com/Danielherresan/IntermedioJava/blob/master/src/main/java/dan/herr/san/poo/ImagenesWiki/java-collections.png?raw=true)
